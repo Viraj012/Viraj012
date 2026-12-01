@@ -1,11 +1,10 @@
 # Vishal Rajpurohit
 
-**Software Engineer · MS Computer Science, Northeastern University (Dec 2026) · Backend, Distributed Systems & AI**
+**Software Engineer · MS Computer Science, Northeastern University · Backend, Distributed Systems & AI**
 
 <img align="right" alt="Vishal Rajpurohit" width="300" src="https://github.com/Viraj012/Viraj012/blob/main/img.png?raw=true" />
 
-- **Background:** 3.5 years building backend services, data pipelines and cloud integrations at Accenture, then backend services and LLM triage at RoonCyber.AI.
-- **Building now:** [AgentCheck](https://github.com/Viraj012/agentcheck), which gives a go or no-go verdict on an AI support agent in about two minutes. It crawls a help center, builds a grounded agent, writes a 24-question exam and grades every answer.
+- **Background:** Backend services, data pipelines and cloud integrations at Accenture, then backend services and LLM triage at RoonCyber.AI.
 - **Interested in:** idempotent, event-driven systems, AI evaluation, and making LLM features reliable in production.
 - **Outside work:** sketching, philosophy, astrophysics and video games.
 
@@ -27,6 +26,9 @@
 ## Stack
 
 **Languages:** Go · Python · Java · TypeScript · C# · C++ · SQL
+
 **Backend & data:** Spring Boot · FastAPI · .NET · PostgreSQL · Redis · Kafka · Airflow · BigQuery
+
 **Cloud & infra:** GCP · AWS · Azure · Docker · Kubernetes · CI/CD
+
 **AI:** RAG · pgvector · Gemini · Vertex AI · MCP · agent evaluation
