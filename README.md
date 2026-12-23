@@ -20,7 +20,7 @@
 |---|---|---|
 | [**AgentCheck**](https://github.com/Viraj012/agentcheck) | A go or no-go verdict on an AI support agent in about two minutes | Python, FastAPI, Postgres + pgvector, Gemini, Next.js |
 | [**LedgerSync**](https://github.com/Viraj012/ledgersync) | 1,000 orders, 845 duplicate webhooks, zero mismatches between Stripe and the ERP | Java 21, Spring Boot, Postgres, Testcontainers |
-| [**DataCraft**](https://github.com/Viraj012/mlops-project) | 2M+ records cleaned at 99.5% accuracy, every run reproducible | Python, Airflow, DVC, GCP, Docker |
+| [**CoverMe**](https://github.com/Viraj012/coverme) | A tailored cover letter from any job page in seconds, [published on the Chrome Web Store](https://chromewebstore.google.com/detail/coverme/dcpjcoihaeknfjnffmcimldjnpilonpc) | JavaScript, Chrome Extensions (Manifest V3), Gemini API |
 | [**BloodTrail**](https://github.com/Viraj012/bloodtrail) | A third-person action game with enemy AI written in C++ | C++, Unreal Engine 5 |
 
 ## Stack
